@@ -1,0 +1,14 @@
+C:\Users\Deghoyan\Desktop\number1\bin\Debug\net10.0\number1.exe
+C:\Users\Deghoyan\Desktop\number1\bin\Debug\net10.0\number1.deps.json
+C:\Users\Deghoyan\Desktop\number1\bin\Debug\net10.0\number1.runtimeconfig.json
+C:\Users\Deghoyan\Desktop\number1\bin\Debug\net10.0\number1.dll
+C:\Users\Deghoyan\Desktop\number1\bin\Debug\net10.0\number1.pdb
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.AssemblyInfoInputs.cache
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.AssemblyInfo.cs
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.csproj.CoreCompileInputs.cache
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.dll
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\refint\number1.dll
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.pdb
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\number1.genruntimeconfig.cache
+C:\Users\Deghoyan\Desktop\number1\obj\Debug\net10.0\ref\number1.dll
